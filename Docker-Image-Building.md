@@ -11,6 +11,8 @@ If successful, the build process should end with a message `Successfully tagged 
 ##### Run the following command to start a container based on your new image
 
 `docker run --publish 8000:8080 --detach --name bb bulletinboard:1.0`
+or
+`docker run -d -p 4200:4200 --name frontendrun frontend`
 
 
 `--publish` asks Docker to forward traffic incoming on the host’s port 8000 to the container’s port 8080.
