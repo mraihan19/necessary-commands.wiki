@@ -14,12 +14,16 @@ If successful, the build process should end with a message `Successfully tagged 
 
 or
 
-`docker run -d -p 4200:4200 --name frontendrun frontend`
+`docker run -d -p 4200:4200 --name bb bulletinboard:1.0`
 
 
 `--publish` asks Docker to forward traffic incoming on the host’s port 8000 to the container’s port 8080.
 
 `--detach` asks Docker to run this container in the background.
+
+##### To access terminal inside a container 
+
+`docker exec -it bb /bin/bash`
 
 ##### To delete a container  
 
