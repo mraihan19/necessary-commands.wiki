@@ -40,3 +40,7 @@ or
 ##### To push your image on to docker hub
 
 `docker push <Your Docker ID>/bulletinboard:1.0`
+
+#If container keeps exiting after being created
+
+`docker run -it -p 5002:5002 --name fi2 faceimg3 /bin/bash`
