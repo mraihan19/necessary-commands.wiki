@@ -2,7 +2,7 @@
 
 #### Clone the repo you want to build a docker image
 
-##### Go to that folder run the following corner
+##### Go to that folder run the following command
 
 `docker build --tag bulletinboard:1.0 .`
 
